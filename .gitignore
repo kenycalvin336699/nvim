@@ -1,2 +1,4 @@
 repomix-output*.xml
 lua/config/local.lua
+lazy-lock.json
+
